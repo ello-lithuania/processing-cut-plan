@@ -1,0 +1,6 @@
+core.jar
+*.jar
+out/
+run/
+dist/
+shots/
